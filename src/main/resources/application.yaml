@@ -1,0 +1,9 @@
+server:
+  port: 8761 # El puerto estándar de Eureka
+spring:
+  application:
+    name: eureka-server
+eureka:
+  client:
+    register-with-eureka: false # El servidor no debe registrarse a sí mismo
+    fetch-registry: false       # El servidor no necesita buscar otros servidores
